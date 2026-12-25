@@ -55,8 +55,19 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.8rem;
     display: flex;
     align-items: center;
+
     font-family: 'Playfair Display', serif;
     transition: transform 0.3s ease;
+}
+/* DreamDay Logo */
+.navbar-brand .dreamday-logo {
+    width: 180px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+
+    background-color: #5A1833;
+    
 }
 
 .navbar-brand:hover {
